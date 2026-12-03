@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilona Mua Studio · Make up un PMU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500;600&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <path id="swirl" d="M2 20 C 10 20, 14 6, 22 8 C 30 10, 22 24, 18 18 C 14 12, 30 2, 36 12 C 40 20, 32 24, 34 16 C 36 8, 50 6, 56 14"/>
+    <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="fb" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13.3 20.2v-6.5h2.1l.35-2.5H13.3V9.7c0-.72.2-1.2 1.24-1.2h1.3V6.27a17 17 0 0 0-1.9-.1c-1.88 0-3.17 1.15-3.17 3.26v1.8H8.65v2.5h2.12v6.5" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header id="header">
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="Ilona Mua studio">
+      <span class="logo-row"><span>ILONA</span><svg class="logo-swirl" viewBox="0 0 58 26"><use href="#swirl"/></svg><span>MUA</span></span>
+      <small>studio</small>
+    </a>
+    <button class="burger" id="burger" aria-label="Izvēlne"><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Par mani</a></li>
+      <li><a href="#services">Pakalpojumi</a></li>
+      <li><a href="#testimonials">Atsauksmes</a></li>
+      <li><a href="#darbi">Darbi</a></li>
+      <li><a href="#faq">BUJ</a></li>
+      <li class="nav-soc"><a href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener" class="nav-ig" aria-label="Instagram @ilonaomua"><svg class="ig"><use href="#ig"/></svg></a><a href="https://www.facebook.com/ilonaomua" target="_blank" rel="noopener" class="nav-ig" aria-label="Facebook"><svg class="ig"><use href="#fb"/></svg></a></li>
+      <li><a href="#booking" class="btn">Pieteikties</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <svg class="hero-swirl" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path id="heroPath" d="M-10 95 C 120 70, 200 140, 300 105 C 380 78, 370 25, 330 40 C 290 56, 340 135, 420 115 C 510 92, 545 35, 600 62 C 645 85, 600 125, 582 100 C 565 75, 640 38, 700 72 C 780 115, 820 40, 885 56 C 945 72, 905 125, 872 104 C 842 84, 920 32, 995 72 C 1065 110, 1130 62, 1210 84"/>
+  </svg>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Vizāžiste · Permanentā grima meistare</span>
+      <h1>Skaistums, kas izceļ <em>Jūs</em></h1>
+      <p>Profesionāls grims, frizūras, permanentais grims, kā arī uzacu un skropstu laminēšana Ilona Mua studijā. Katrs tēls tiek veidots individuāli, lai Jūs justos pārliecināta un dabiski skaista.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn">Pieteikties vizītei</a>
+        <a href="#services" class="link-arrow">Skatīt cenas <span>→</span></a>
+      </div>
+      <div class="hero-stats">
+        <div><b>MAKE UP</b><small>50 €</small></div>
+        <div><b>LAMINĒŠANA</b><small>no 35 €</small></div>
+        <div><b>PMU</b><small>no 50 €</small></div>
+      </div>
+    </div>
+
+    <div class="hero-art reveal d1">
+      <div class="arch-frame"></div>
+      <div class="arch">
+        <img src="foto/hero-logo.jpg" alt="Ilona Mua studio, make up darbs">
+      </div>
+      <figure class="hero-mini"><img src="foto/lips.jpg" alt="Lūpu permanents"><span>Lūpu permanents</span></figure>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 132 132">
+          <defs><path id="circle" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+          <text><textPath href="#circle">ILONA MUA STUDIO · MAKE UP · PMU ·</textPath></text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-photo reveal">
+      <div class="frame"></div>
+      <img src="foto/studio2.jpg" alt="Ilona darbā studijā" loading="lazy">
+      <span class="tag">Studijā</span>
+    </div>
+    <div class="about-text reveal d1">
+      <span class="eyebrow">Par mani</span>
+      <p class="about-quote" style="margin-bottom:30px">Grimam jāizceļ <em>Jūs</em>, nevis jāslēpj. Svaigāka, mirdzošāka un pilnīgi savā ādā.</p>
+      <p>Esmu Ilona, vizāžiste un permanentā grima meistare. Veidoju tēlus kāzām, svētkiem, fotosesijām un ikdienai, kā arī veicu uzacu un skropstu laminēšanu un PMU procedūras.</p>
+      <p>Katra vizīte sākas ar sarunu par Jūsu stilu, ādu un notikumu, lai rezultāts būtu personisks un ilgnoturīgs. Piedāvāju arī make up apmācības, gan individuāli, gan grupām.</p>
+      <p class="signature">Ilona</p>
+      <div class="values">
+        <div><b>Individuāli</b><small>Tēls, kas veidots tieši Jums</small></div>
+        <div><b>Rūpīgi</b><small>Ādas sagatavošana noturīgam rezultātam</small></div>
+        <div><b>Kvalitatīvi</b><small>Profesionāli, ādai draudzīgi produkti</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="price-card">
+      <div class="card-top reveal">
+        <span class="logo big light" aria-hidden="true">
+          <span class="logo-row"><span>ILONA</span><svg class="logo-swirl" viewBox="0 0 58 26"><use href="#swirl"/></svg><span>MUA</span></span>
+          <small>studio</small>
+        </span>
+        <div class="title-pill"><h2>PAKALPOJUMI</h2></div>
+      </div>
+
+      <div class="tabs reveal" id="tabs">
+        <button class="tab active" data-cat="all">Visi</button>
+        <button class="tab" data-cat="makeup">Make up un frizūra</button>
+        <button class="tab" data-cat="brows">Uzacis un skropstas</button>
+        <button class="tab" data-cat="pmu">Permanentais grims</button>
+        <button class="tab" data-cat="lessons">Apmācības</button>
+      </div>
+
+      <div id="menu"></div>
+
+      <div class="pill notes-pill reveal">
+        <p>Citu meistaru PMU korekcija/atjaunošana pielīdzināma pirmreizējās PMU procedūras cenai.</p>
+        <p>Izbraucieniem pie klientiem uz mājām tiek papildus pierēķināti degvielas izdevumi.</p>
+      </div>
+      <p class="menu-hint">Pieskarieties pakalpojumam, lai pievienotu to savai vizītei.</p>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="container">
+    <div class="head reveal">
+      <div>
+        <span class="eyebrow">Pieraksts</span>
+        <h2>Piesakieties <em>vizītei</em></h2>
+      </div>
+      <p>Izvēlieties pakalpojumus, datumu un laiku. Pēc pieteikuma saņemšanas Ilona ar Jums sazināsies, lai apstiprinātu vizīti.</p>
+    </div>
+
+    <div class="book-wrap reveal">
+      <form class="book-form" id="bookingForm" novalidate>
+        <div class="step">
+          <div class="step-title"><span>i.</span><h3>Pakalpojumi</h3></div>
+          <div class="chips" id="chips"></div>
+        </div>
+
+        <div class="step">
+          <div class="step-title"><span>ii.</span><h3>Vēlamais datums un laiks</h3></div>
+          <div class="field" style="max-width:280px">
+            <label for="date">Vēlamais datums</label>
+            <input type="date" id="date">
+          </div>
+          <div id="slots" class="slots"><p class="hint">Izvēlieties datumu, lai redzētu laikus. Ilona apstiprinās laiku personīgi.</p></div>
+          <a class="slots-ig" href="https://www.instagram.com/stories/highlights/18006740758822681/" target="_blank" rel="noopener">Aktuālie pieejamie laiki Instagram →</a>
+        </div>
+
+        <div class="step">
+          <div class="step-title"><span>iii.</span><h3>Jūsu dati</h3></div>
+          <div class="row">
+            <div class="field"><label for="name">Vārds, uzvārds</label><input type="text" id="name" autocomplete="name"></div>
+            <div class="field"><label for="phone">Tālrunis</label><input type="tel" id="phone" autocomplete="tel"></div>
+          </div>
+          <div class="field"><label for="email">E-pasts</label><input type="email" id="email" autocomplete="email"></div>
+          <label class="check"><input type="checkbox" id="travel"> Vēlos izbraukumu pie manis <small>(+ degvielas izdevumi)</small></label>
+          <div class="field" style="margin-top:14px"><label for="notes">Piezīmes <span style="text-transform:none;letter-spacing:0">(pasākums, iedvesma, ādas jutīgums)</span></label><textarea id="notes"></textarea></div>
+        </div>
+
+        <label class="check consent"><input type="checkbox" id="consent"> <span>Piekrītu, ka mani dati (vārds, tālrunis, e-pasts) tiek izmantoti tikai pieraksta apstrādei un saziņai par vizīti.</span></label>
+        <p class="error" id="error" role="alert"></p>
+        <button type="submit" class="btn" style="width:100%">Nosūtīt pieteikumu</button>
+      </form>
+
+      <aside class="summary">
+        <span class="eyebrow">Kopsavilkums</span>
+        <h3>Jūsu <em>vizīte</em></h3>
+        <ul id="sumList"></ul>
+        <div class="sum-line"><span>Datums</span><span id="sumWhen">-</span></div>
+        <div class="sum-line"><span>Izbraukums</span><span id="sumTravel">Nē</span></div>
+        <div class="sum-total"><span>Kopā</span><span id="sumTotal">0 €</span></div>
+        <p class="note">Studija: Dobeles šoseja 2, Jelgava. Tālr. +371 24550113.<br>Samaksa studijā. Izbraucieniem pie klientiem uz mājām tiek papildus pierēķināti degvielas izdevumi.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="head center reveal"><div><span class="eyebrow">Atsauksmes</span></div></div>
+    <div class="quote reveal">
+      <p class="quote-text" id="qText"></p>
+      <p class="quote-name" id="qName"></p>
+      <div class="q-nav">
+        <button class="q-btn" id="qPrev" aria-label="Iepriekšējā">←</button>
+        <span class="q-count" id="qCount"></span>
+        <button class="q-btn" id="qNext" aria-label="Nākamā">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="insta" id="darbi">
+  <div class="container">
+    <div class="head reveal">
+      <div>
+        <span class="eyebrow">Portfolio</span>
+        <h2>Mani <em>darbi</em></h2>
+      </div>
+      <p>Make up, PMU, laminēšanas, kāzu un fotosesiju darbi. Izvēlieties kategoriju vai pieskarieties attēlam, lai to apskatītu tuvāk.</p>
+    </div>
+    <div class="tabs pf-tabs reveal" id="pfTabs">
+      <button class="pf-tab active" data-f="all">Visi</button>
+      <button class="pf-tab" data-f="makeup">Make up</button>
+      <button class="pf-tab" data-f="pmu">PMU</button>
+      <button class="pf-tab" data-f="lam">Laminēšana</button>
+      <button class="pf-tab" data-f="kazas">Kāzas</button>
+      <button class="pf-tab" data-f="foto">Fotosesijas</button>
+    </div>
+    <div class="portfolio reveal" id="portfolio"></div>
+    <div class="insta-cta reveal">
+      <a class="handle" href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener"><svg class="ig"><use href="#ig"/></svg>@ilonaomua</a>
+      <a href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener" class="btn">Vairāk darbu Instagram</a>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Aizvērt">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Iepriekšējā">←</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Nākamā">→</button>
+</div>
+
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-side reveal">
+      <span class="eyebrow">BUJ</span>
+      <h2>Biežāk uzdotie <em>jautājumi</em></h2>
+      <p>Viss, kas jāzina pirms vizītes. Ja ir vēl kādi jautājumi, droši sazinieties.</p>
+      <div style="display:flex;gap:28px;flex-wrap:wrap"><a href="tel:+37124550113" class="link-arrow">Zvanīt +371 24550113 <span>→</span></a><a href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener" class="link-arrow">Rakstīt Instagram <span>→</span></a></div>
+    </div>
+    <div class="reveal d1" id="faqList"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div class="ft-text">
+        <span class="eyebrow" style="color:var(--pink)">Rezervējiet savu laiku</span>
+        <h2>Radīsim Jūsu <em>tēlu</em></h2>
+        <p>Make up, PMU, laminēšana vai apmācības. Izvēlieties laiku, un Ilona ar Jums sazināsies.</p>
+        <a href="#booking" class="btn">Pieteikties vizītei</a>
+      </div>
+      <div class="ft-photo" role="img" aria-label="Ilona Mua studio portrets"></div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo light">
+          <span class="logo-row"><span>ILONA</span><svg class="logo-swirl" viewBox="0 0 58 26"><use href="#swirl"/></svg><span>MUA</span></span>
+          <small>studio</small>
+        </a>
+        <p class="foot-about">Make up, frizūras, permanentais grims, skropstu un uzacu laminēšana, uzacu korekcija un make up apmācības.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ig"><use href="#ig"/></svg></a>
+          <a href="https://www.facebook.com/ilonaomua" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ig"><use href="#fb"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Studija</h4>
+        <ul><li><a href="https://www.google.com/maps/search/?api=1&query=Dobeles+%C5%A1oseja+2%2C+Jelgava" target="_blank" rel="noopener">Dobeles šoseja 2<br>Jelgava</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=Dobeles+%C5%A1oseja+2%2C+Jelgava" target="_blank" rel="noopener" style="color:#ff8cc3">Skatīt kartē →</a></li></ul>
+      </div>
+      <div>
+        <h4>Darba laiks</h4>
+        <ul><li>P - Pk · 10:00 - 19:00</li><li>S · 10:00 - 16:00</li><li>Sv · slēgts</li></ul>
+      </div>
+      <div>
+        <h4>Kontakti</h4>
+        <ul>
+          <li><a href="tel:+37124550113">+371 24550113</a></li>
+          <li><a href="https://www.instagram.com/ilonaomua/" target="_blank" rel="noopener">Instagram · @ilonaomua</a></li>
+          <li><a href="https://www.facebook.com/ilonaomua" target="_blank" rel="noopener">Facebook · Ilona Mua</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="year"></span> Ilona Mua Studio</span><span>Make up · PMU</span></div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <span class="eyebrow">Pieteikums saņemts</span>
+    <h3>Paldies, <em id="mName"></em>!</h3>
+    <p>Ilona drīzumā ar Jums sazināsies, lai apstiprinātu laiku.</p>
+    <div class="details" id="modalDetails"></div>
+    <button class="btn" id="closeModal">Aizvērt</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Uz augšu">↑</button>
+
+<script>
+const groups = [
+  {id:'makeup',  name:'Make up un frizūra'},
+  {id:'brows',   name:'Uzacis un skropstas'},
+  {id:'pmu',     name:'Permanentais grims'},
+  {id:'lessons', name:'Apmācības'},
+];
+const services = [
+  {id:'makeup',   cat:'makeup',  name:'Make up', price:50},
+  {id:'hair',     cat:'makeup',  name:'Frizūra', price:20, max:50},
+
+  {id:'browcor',  cat:'brows',   name:'Uzacu korekcija + krāsošana', price:20},
+  {id:'browlam',  cat:'brows',   name:'Uzacu laminēšana', sub:'+ krāsošana, korekcija, botokss', price:35},
+  {id:'lashlam',  cat:'brows',   name:'Skropstu laminēšana', sub:'+ krāsošana, botokss', price:35},
+  {id:'bothlam',  cat:'brows',   name:'Uzacu + skropstu laminēšana', price:60},
+
+  {id:'lips',     cat:'pmu',     name:'Lūpu permanents', price:110},
+  {id:'brows',    cat:'pmu',     name:'Uzacu permanents', price:110},
+  {id:'pmucor',   cat:'pmu',     name:'Lūpu / uzacu permanenta korekcija', sub:'veic 4-6 nedēļas pēc procedūras', price:60},
+  {id:'pmuref',   cat:'pmu',     name:'Lūpu / uzacu permanenta atjaunošana', sub:'veic 1,5-2 gadus pēc procedūras', price:80},
+  {id:'liner',    cat:'pmu',     name:'Starpskropstu līnijas permanents', price:70},
+  {id:'linercor', cat:'pmu',     name:'Starpskropstu līnijas permanenta korekcija', price:50},
+
+  {id:'course',   cat:'lessons', name:'Make up apmācības · pilns kurss', sub:'individuālas vai līdz 2 cilvēkiem · 6 h, materiāli iekļauti', price:150},
+  {id:'group',    cat:'lessons', name:'Make up apmācības grupām', sub:'vecmeitu ballītes, dzimšanas dienas, saliedēšanās pasākumi u.c.', price:null},
+];
+
+const reviews = [
+  {t:'Kāzu grims izturēja visu dienu un nakti, un fotogrāfijās izskatījos tieši tā, kā biju sapņojusi.', n:'Klientes vārds', s:'Make up'},
+  {t:'Uzacu laminēšana izskatās tik dabiski! Ļoti rūpīga un patīkama procedūra.', n:'Klientes vārds', s:'Uzacu laminēšana'},
+  {t:'Apmācībās beidzot iemācījos ikdienas grimu, kas der tieši manai sejai. Iesaku!', n:'Klientes vārds', s:'Make up apmācības'},
+];
+
+const faqs = [
+  {q:'Cik laicīgi jāpiesakās vizītei?', a:'Ikdienas procedūrām parasti pietiek pieteikties dažas dienas iepriekš. Kāzām un pasākumiem ieteicams rezervēt laiku vismaz 1-3 mēnešus iepriekš, jo sestdienas aizpildās ātri.'},
+  {q:'Kā sagatavoties grima procedūrai?', a:'Lūdzu, ierodieties ar tīru, mitrinātu ādu. Uzacu un skropstu procedūrām attiecīgajā dienā neizmantojiet skropstu tušu un uzacu produktus.'},
+  {q:'Kad jāveic PMU korekcija un atjaunošana?', a:'Lūpu vai uzacu permanenta korekciju veic 4-6 nedēļas pēc procedūras, bet atjaunošanu 1,5-2 gadus pēc procedūras.'},
+  {q:'Vai veicat citu meistaru PMU korekciju?', a:'Jā. Citu meistaru PMU korekcija vai atjaunošana tiek pielīdzināta pirmreizējās PMU procedūras cenai.'},
+  {q:'Vai iespējams izbraukums pie klienta?', a:'Jā, iespējams. Izbraucieniem pie klientiem uz mājām tiek papildus pierēķināti degvielas izdevumi. Atzīmējiet to, piesakoties vizītei.'},
+  {q:'Kā notiek grupu apmācības?', a:'Grupu apmācības piemērotas vecmeitu ballītēm, dzimšanas dienām, saliedēšanās pasākumiem u.c. Cenu un detaļas lūdzu saskaņot privāti.'},
+];
+
+const SLOTS = ['10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00','18:00'];
+
+const $  = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const state = {selected:new Set(), date:'', time:''};
+const priceText = (s, short) => s.price == null ? (short ? 'pēc vienošanās' : 'sazināties<br>privāti')
+                              : s.max ? `${s.price}-${s.max} €` : `${s.price} €`;
+
+const words = ['Make up','Frizūras','Laminēšana','Permanentais grims','Apmācības'];
+$('#ribbon').innerHTML = [...words,...words,...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+function renderMenu(cat='all'){
+  $('#menu').innerHTML = groups.filter(g=>cat==='all'||g.id===cat).map((g,gi)=>`
+    <div class="group" style="animation-delay:${gi*.06}s">
+      <p class="group-label">${g.name}</p>
+      ${services.filter(s=>s.cat===g.id).map(s=>{
+        const on = state.selected.has(s.id);
+        return `<button type="button" class="m-row ${on?'on':''}" data-id="${s.id}" aria-pressed="${on}">
+          <span class="pill m-name"><span><b>${s.name}</b>${s.sub?`<small>${s.sub}</small>`:''}</span><span class="m-check">${on?'✓':'+'}</span></span>
+          <span class="pill m-price ${s.price==null?'contact':''}">${priceText(s)}</span>
+        </button>`;}).join('')}
+    </div>`).join('');
+}
+$('#tabs').addEventListener('click', e=>{
+  const t = e.target.closest('.tab'); if(!t) return;
+  $$('.tab').forEach(x=>x.classList.remove('active')); t.classList.add('active');
+  renderMenu(t.dataset.cat);
+});
+$('#menu').addEventListener('click', e=>{
+  const r = e.target.closest('.m-row'); if(!r) return;
+  const cb = document.getElementById('c-'+r.dataset.id);
+  cb.checked = !cb.checked; cb.dispatchEvent(new Event('change',{bubbles:true}));
+});
+
+$('#chips').innerHTML = services.map(s=>`
+  <span class="chip"><input type="checkbox" id="c-${s.id}" value="${s.id}"><label for="c-${s.id}">${s.name}<small>${priceText(s,true)}</small></label></span>`).join('');
+$('#chips').addEventListener('change', e=>{
+  e.target.checked ? state.selected.add(e.target.value) : state.selected.delete(e.target.value);
+  renderMenu($('.tab.active').dataset.cat); updateSummary();
+});
+$('#travel').addEventListener('change', updateSummary);
+
+function prettyDate(v){ return new Date(v+'T12:00').toLocaleDateString('lv-LV',{weekday:'long',day:'numeric',month:'long'}); }
+function totalText(chosen){
+  if(!chosen.length) return '0 €';
+  const sum = chosen.reduce((a,s)=>a+(s.price||0),0);
+  const variable = chosen.some(s=>s.max || s.price==null);
+  if(sum===0) return 'pēc vienošanās';
+  return (variable?'no ':'') + sum + ' €';
+}
+function updateSummary(){
+  const chosen = services.filter(s=>state.selected.has(s.id));
+  $('#sumList').innerHTML = chosen.length
+    ? chosen.map(s=>`<li><span>${s.name}</span><span>${priceText(s,true)}</span></li>`).join('')
+    : '<li class="empty">Pakalpojumi vēl nav izvēlēti.</li>';
+  $('#sumTotal').textContent = totalText(chosen);
+  $('#sumWhen').textContent = state.date ? prettyDate(state.date)+(state.time?', '+state.time:'') : '-';
+  $('#sumTravel').textContent = $('#travel').checked ? 'Jā, + degviela' : 'Nē';
+  return chosen;
+}
+
+const today = new Date(); today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
+$('#date').min = today.toISOString().slice(0,10);
+$('#date').addEventListener('change', e=>{
+  state.date = e.target.value; state.time = '';
+  const box = $('#slots');
+  if(!state.date){ box.innerHTML='<p class="hint">Izvēlieties datumu, lai redzētu laikus. Ilona apstiprinās laiku personīgi.</p>'; return updateSummary(); }
+  const day = new Date(state.date+'T12:00').getDay();
+  if(day===0){ box.innerHTML='<p class="hint">Svētdienās studija ir slēgta. Lūdzu, izvēlieties citu datumu.</p>'; return updateSummary(); }
+  const list = day===6 ? SLOTS.slice(0,6) : SLOTS;
+  box.innerHTML = list.map(t=>`<button type="button" class="slot" data-t="${t}">${t}</button>`).join('');
+  updateSummary();
+});
+$('#slots').addEventListener('click', e=>{
+  const b = e.target.closest('.slot'); if(!b||b.disabled) return;
+  $$('.slot').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+  state.time = b.dataset.t; updateSummary();
+});
+
+$('#bookingForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const err = $('#error');
+  const name=$('#name').value.trim(), phone=$('#phone').value.trim(), email=$('#email').value.trim();
+  if(!state.selected.size) return err.textContent='Lūdzu, izvēlieties vismaz vienu pakalpojumu.';
+  if(!state.date||!state.time) return err.textContent='Lūdzu, izvēlieties datumu un laiku.';
+  if(!name||!phone) return err.textContent='Lūdzu, ievadiet savu vārdu un tālruņa numuru.';
+  if(!/^\S+@\S+\.\S+$/.test(email)) return err.textContent='Lūdzu, ievadiet derīgu e-pasta adresi.';
+  if(!$('#consent').checked) return err.textContent='Lūdzu, apstipriniet piekrišanu datu apstrādei.';
+  err.textContent='';
+  const chosen = updateSummary();
+  $('#mName').textContent = name.split(' ')[0];
+  $('#modalDetails').innerHTML = `
+    <div><span>Pakalpojumi</span><b>${chosen.map(s=>s.name).join(', ')}</b></div>
+    <div><span>Datums</span><b>${prettyDate(state.date)}</b></div>
+    <div><span>Laiks</span><b>${state.time}</b></div>
+    <div><span>Izbraukums</span><b>${$('#travel').checked?'Jā':'Nē'}</b></div>
+    <div><span>Kopā</span><b>${totalText(chosen)}</b></div>
+    <div><span>E-pasts</span><b>${esc(email)}</b></div>`;
+  $('#modal').classList.add('show');
+});
+$('#closeModal').addEventListener('click', ()=>{
+  $('#modal').classList.remove('show');
+  $('#bookingForm').reset(); state.selected.clear(); state.date=''; state.time='';
+  $('#slots').innerHTML='<p class="hint">Izvēlieties datumu, lai redzētu laikus. Ilona apstiprinās laiku personīgi.</p>';
+  renderMenu($('.tab.active').dataset.cat); updateSummary();
+});
+$('#modal').addEventListener('click', e=>{ if(e.target.id==='modal') $('#closeModal').click(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && $('#modal').classList.contains('show')) $('#closeModal').click(); });
+
+let q = 0, qTimer;
+function showQuote(i){
+  q = (i+reviews.length)%reviews.length;
+  const t = $('#qText'); t.classList.add('out');
+  setTimeout(()=>{
+    t.textContent = '„'+reviews[q].t+'”';
+    $('#qName').innerHTML = `${reviews[q].n}<small>${reviews[q].s}</small>`;
+    $('#qCount').innerHTML = `0${q+1} <i>/ 0${reviews.length}</i>`;
+    t.classList.remove('out');
+  },350);
+  clearInterval(qTimer); qTimer = setInterval(()=>showQuote(q+1),7000);
+}
+$('#qPrev').addEventListener('click',()=>showQuote(q-1));
+$('#qNext').addEventListener('click',()=>showQuote(q+1));
+showQuote(0);
+
+const portfolio = [
+  {src:'foto/sleep.jpg',    t:'Make up',                 c:['makeup','foto'], cls:'big'},
+  {src:'foto/lips.jpg',     t:'Lūpu permanents',         c:['pmu']},
+  {src:'foto/umbrella.jpg', t:'Kāzu make up',            c:['kazas','makeup'], cls:'tall'},
+  {src:'foto/lam.jpg',      t:'Uzacu laminēšana',        c:['lam']},
+  {src:'foto/bw-logo.jpg',  t:'Make up · fotosesija',    c:['makeup','foto'], cls:'tall'},
+  {src:'foto/winter2.jpg',  t:'Make up',                 c:['makeup']},
+  {src:'foto/bluesuit.jpg', t:'Fotosesija',              c:['foto','makeup'], cls:'wide'},
+  {src:'foto/white2.jpg',   t:'Make up · fotosesija',    c:['makeup','foto']},
+  {src:'foto/studio2.jpg',  t:'Kāzu make up studijā',    c:['kazas','makeup']},
+  {src:'foto/brows.jpg',    t:'Uzacu permanents',        c:['pmu']},
+  {src:'foto/stool.jpg',    t:'Fotosesija',              c:['foto','makeup'], cls:'tall'},
+  {src:'foto/mature.jpg',   t:'Make up',                 c:['makeup','foto'], cls:'tall'},
+  {src:'foto/leather.jpg',  t:'Make up un frizūra',      c:['foto','makeup'], cls:'tall'},
+  {src:'foto/leopard.jpg',  t:'Make up',                 c:['makeup']},
+  {src:'foto/laptop2.jpg',  t:'Make up · fotosesija',    c:['makeup','foto']},
+];
+const pfEl = $('#portfolio');
+pfEl.innerHTML = portfolio.map((p,i)=>`<figure class="pf ${p.cls||''}" data-i="${i}"><img src="${p.src}" alt="${p.t}" loading="lazy"><figcaption>${p.t}</figcaption></figure>`).join('');
+let pfFilter = 'all';
+$('#pfTabs').addEventListener('click',e=>{
+  const b = e.target.closest('.pf-tab'); if(!b) return;
+  $$('.pf-tab').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+  pfFilter = b.dataset.f;
+  pfEl.classList.toggle('filtered', pfFilter!=='all');
+  pfEl.querySelectorAll('.pf').forEach(f=>{
+    const p = portfolio[+f.dataset.i];
+    f.classList.toggle('hide', pfFilter!=='all' && !p.c.includes(pfFilter));
+  });
+});
+const visible = () => portfolio.map((p,i)=>i).filter(i=>pfFilter==='all'||portfolio[i].c.includes(pfFilter));
+let lb = 0;
+function openLb(i){ const v=visible(); lb=(i+v.length)%v.length; const p=portfolio[v[lb]]; $('#lbImg').src=p.src; $('#lbImg').alt=p.t; $('#lightbox').classList.add('show'); }
+pfEl.addEventListener('click',e=>{ const f=e.target.closest('.pf'); if(f) openLb(visible().indexOf(+f.dataset.i)); });
+$('#lbClose').addEventListener('click',()=>$('#lightbox').classList.remove('show'));
+$('#lbPrev').addEventListener('click',()=>openLb(lb-1));
+$('#lbNext').addEventListener('click',()=>openLb(lb+1));
+$('#lightbox').addEventListener('click',e=>{ if(e.target.id==='lightbox') $('#lightbox').classList.remove('show'); });
+document.addEventListener('keydown',e=>{
+  if(!$('#lightbox').classList.contains('show')) return;
+  if(e.key==='Escape') $('#lightbox').classList.remove('show');
+  if(e.key==='ArrowLeft') openLb(lb-1);
+  if(e.key==='ArrowRight') openLb(lb+1);
+});
+
+$('#faqList').innerHTML = faqs.map(f=>`
+  <div class="faq-item"><button class="faq-q">${f.q}<span class="ico"></span></button><div class="faq-a"><p>${f.a}</p></div></div>`).join('');
+$('#faqList').addEventListener('click', e=>{
+  const b = e.target.closest('.faq-q'); if(!b) return;
+  const item = b.parentElement, a = item.querySelector('.faq-a');
+  const open = item.classList.toggle('open');
+  a.style.maxHeight = open ? a.scrollHeight+'px' : 0;
+});
+
+$('#burger').addEventListener('click',()=>{ $('#burger').classList.toggle('open'); $('#navLinks').classList.toggle('open'); });
+$$('#navLinks a').forEach(a=>a.addEventListener('click',()=>{ $('#burger').classList.remove('open'); $('#navLinks').classList.remove('open'); }));
+addEventListener('scroll',()=>{
+  $('#header').classList.toggle('scrolled', scrollY>10);
+  $('#toTop').classList.toggle('show', scrollY>700);
+},{passive:true});
+$('#toTop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+const io = new IntersectionObserver(entries=>entries.forEach(en=>{
+  if(!en.isIntersecting) return;
+  en.target.classList.add('in'); io.unobserve(en.target);
+}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+
+const hp = $('#heroPath');
+if(hp && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const L = hp.getTotalLength();
+  hp.style.strokeDasharray = L; hp.style.strokeDashoffset = L;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    hp.style.transition = 'stroke-dashoffset 3.5s cubic-bezier(.22,.61,.36,1)';
+    hp.style.strokeDashoffset = 0;
+  }));
+}
+
+$('#year').textContent = new Date().getFullYear();
+renderMenu(); updateSummary();
+</script>
+</body>
+</html>
