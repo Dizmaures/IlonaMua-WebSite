@@ -15,7 +15,7 @@ A responsive website for Ilona Mua Studio, a makeup and permanent makeup (PMU) s
 </p>
 <p align="center">
   <img src="screenshot4.png.png" width="49%" alt="Website screenshot 3"/>
-  <img src="screenshot5.png.png" width="49%" alt="Website screenshot 4"/>
+  <img src="screenshot5.png" width="49%" alt="Website screenshot 4"/>
 </p>
 
 ## Features
