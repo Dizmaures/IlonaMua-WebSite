@@ -9,7 +9,7 @@ A responsive website for Ilona Mua Studio, a makeup and permanent makeup (PMU) s
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-![Website screenshot](screenshot.png)
+![Website screenshot](screenshot.png.png)
 
 ## Features
 
