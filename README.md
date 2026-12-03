@@ -41,8 +41,9 @@ A responsive website for Ilona Mua Studio, a makeup and permanent makeup (PMU) s
 
 ```
 IlonaMua-WebSite/
-├── index.html   # Page structure, content and scripts
+├── index.html   # Page structure and content
 ├── style.css    # All styles
+├── script.js    # All scripts (booking, portfolio, FAQ, etc.)
 └── foto/        # Images
 ```
 
